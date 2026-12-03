@@ -17,3 +17,5 @@ var W="254742099793",E="milestonemotionproductions@gmail.com";function msg(){var
 var w=document.getElementById("cf-w"),e=document.getElementById("cf-e");
 if(w)w.addEventListener("click",function(){location.href="https://wa.me/"+W+"?text="+encodeURIComponent(msg())});
 if(e)e.addEventListener("click",function(){location.href="mailto:"+E+"?subject="+encodeURIComponent("Project enquiry")+"&body="+encodeURIComponent(msg())})}catch(x){}})();
+
+(function(){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)return;Array.prototype.forEach.call(document.querySelectorAll(".logo-vid,.about-vid"),function(v){v.removeAttribute("autoplay");v.pause()})}catch(e){}})();
