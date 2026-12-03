@@ -23,3 +23,12 @@
 .tcard .tbtn:hover,.tcard .tbtn:focus-visible{background:var(--y);transform:none;box-shadow:none}
 .tcard .tth{display:none}
 @media (prefers-reduced-motion:reduce){.tmq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+.tile .ti.ti-logo{display:flex;align-items:center;justify-content:center;background:#0d0d0d}
+.tile .ti.ti-logo img{width:62%;height:auto;object-fit:contain}
+.quote .gd{max-width:240px;margin:14px 0 8px}
+#lb.tl img{max-width:min(520px,88vw);max-height:60vh}
+/* clean logo */
+.logo{background:#fff;border-radius:.22em;padding:.08em .12em;box-sizing:content-box}
+.about .photo.logo-photo,.tile .ti.ti-logo{background:#fff}
+.about .photo.logo-photo img{width:66%}
+.tile .ti.ti-logo img{width:auto;height:78%;max-width:78%}
